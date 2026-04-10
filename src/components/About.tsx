@@ -6,9 +6,9 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          I am a 17-year-old frontend developer specializing in Next.js,
+          Tailwind CSS, and modern web technologies. I build fast, responsive,
+          and visually appealing websites for clients.
         </p>
       </div>
     </div>
